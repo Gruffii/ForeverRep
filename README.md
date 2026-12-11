@@ -2,15 +2,18 @@
 
 **Reputation tracker, farming planner and turn-in assistant for World of Warcraft: Forever.**
 
-Version: **2.2.3** · Client: **WoW Forever** · Interface: **16001**
+Current development version: **2.4.1** · Client: **WoW Forever** · Interface: **16001**
 
-[English](#features) · [Deutsch](#funktionen) · [Changelog](CHANGELOG.md)
+[English](#features) · [Screenshots](#screenshots) · [Deutsch](#funktionen) · [Changelog](CHANGELOG.md)
 
 ## Features
 
 - Reputation progress and farming route planning
 - Turn-in item counts from bags and bank, reputation limits and buffs
 - NPC turn-in helper, reward database and HUD overlay
+- Classic Blizzard-style resizable UI with faction search, favorites and progress bars
+- Extended rewards and recipes database with grouped reputation standings, search, native item icons, quality colors, tooltips and chat links
+- Compact HUD, graphical reputation progress in chat and integration with Blizzard's reputation panel
 - Performance diagnostics; optional TomTom integration
 
 ## Installation
@@ -26,7 +29,33 @@ Use `/frep perf` for the report, `/frep perf start` to start a measurement, `/fr
 
 ## Screenshots
 
-In-game screenshots will be added by the author.
+Real in-game views from ForeverRep **v2.4.1**. The classic Blizzard-style interface is retained throughout.
+
+### Rewards & Recipes
+
+Browse faction rewards by reputation standing. Search by item name or ID, see native item quality colors and quickly identify locked rewards.
+
+*Hauptfenster mit Fraktionsliste und nach Rufstufe gruppierten Belohnungen.*
+
+<!-- Screenshot: screenshots/rewards.webp -->
+
+### Quests & Farming
+
+Review repeatable reputation quests, turn-in requirements and item counts in your bags and bank, with recommendations for when to hand them in.
+
+*Quest- und Farming-Ansicht mit Abgabehilfe und Bankauswertung.*
+
+<!-- Screenshot: screenshots/quests-farming.webp -->
+
+### Compact HUD
+
+Track your active faction, reputation progress, session gains and estimated time to the next standing without opening the main window.
+
+*Kompaktes HUD mit Live-Ruffortschritt und Sitzungsstatistik.*
+
+<!-- Screenshot: screenshots/hud.webp -->
+
+*Screenshot files are being prepared for upload.*
 
 ## Funktionen
 
@@ -35,6 +64,9 @@ Ruf-Tracker, Farmplaner und NPC-Abgabehelfer für World of Warcraft: Forever.
 - Ruffortschritt und Planung des Ruf-Farmens
 - Abgabeitems aus Taschen und Bank, Rufgrenzen und Buffs
 - NPC-Abgabehelfer, Belohnungsdatenbank und HUD
+- Klassische Blizzard-Oberfläche mit veränderbarer Fenstergröße, Fraktionssuche, Favoriten und Rufbalken
+- Erweiterte Belohnungs- und Rezeptdatenbank mit Rufstufen-Gruppierung, Suche, Original-Icons, Qualitätsfarben, Tooltips und Chatlinks
+- Kompaktes HUD, grafischer Rufbalken im Chat und Verknüpfung mit dem Blizzard-Ruffenster
 - Performance-Diagnose; optionale TomTom-Integration
 
 ## Installation (Deutsch)
